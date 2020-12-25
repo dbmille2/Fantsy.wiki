@@ -10,10 +10,10 @@
 - Posts can contain links to external news articles
 - Can tag users "@" and players "#"
 
-## Comment on Posts
-- Users can comment on another user's post, or their own
-- Comments are hidden on feed, shown if they click on post
-- Number of comments shown on post in the feed
+## Reply to Posts
+- Users can reply to another user's post, or their own
+- Replies are hidden on feed, shown if they click on post
+- Number of replies shown on post in the feed
 
 ## Star Posts
 - Users can star a post to show quality of post
