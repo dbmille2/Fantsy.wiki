@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/dbmille2/Fantsy/blob/main/git-images/updatedDB.png)
+![Database Schema](https://github.com/dbmille2/Fantsy/blob/main/git-images/database.png)
